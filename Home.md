@@ -5,7 +5,7 @@ It currently supports loading executable file formats like MZ, ELF, AmigaOS Hunk
 Currently, Reko has reasonably complete support of x86, 68k, PowerPC (32- and 64-bit) processor architectures; you should be able to decompile most of any binary targeting these architectures. Partial support of MIPS, Z-80, M6502, and PDP-11 processor architectures is in place. Naturally, new architectures are always welcome!
 
 ### FAQ
-* **I have a binary that has been packed with a [Packer](Packer) and Reko is failing to open it**. Reko has an extensible architecture that supports adding unpacking scripts. If you need assistance with a specific unpacking script, create a [Feature request](https://github.com/uxmal/reko/issues) and you will get assistance.
+Frequently asked questions are answered in the [FAQ](FAQ) pages.
 
 ### Contributing
 
