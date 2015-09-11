@@ -8,6 +8,7 @@ This is a list of features or work items for the Reko decompiler. The tasks are 
 ***
 
 ### Short term work items
+* User interface for editing procedure properties (specifically, their signatures) [@uxmal]
 * Repair metadata loading mechanism [@uxmal]
 * AmigaOS platform designer user interface [@nemerle]
 
