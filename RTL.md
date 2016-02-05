@@ -82,5 +82,16 @@ Expressions can be further composed by combinations of base expressions and the 
 **Applications** model calls to functions:
 `fn0124_0123(ecx)`
 
+The **DPB** function is derived from a function in Common Lisp that takes its name from a PDP-10 instruction, also called `DPB` (http://pdp10.nocrew.org/docs/instruction-set/Byte.html), which would **d**e**p**osit a **b**yte inside of a larger word. Reko uses `DPB` to models how, on some architectures, a byte load is stored into an architectural register that is wider than a byte without modifying the remainder of the register.  For instance, the m68k instruction:
+```
+move.b (a5),d3
+```
+will be "lifted" to the RTL:
+```
+tmp = Mem0[a5:byte]     // load a byte from memory
+d3 = DPB(d3, tmp, 0)    // deposit the byte at offset 0 of d3.
+```
+
+
 
 
