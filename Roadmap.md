@@ -10,11 +10,11 @@ The reko codebase is also generously scattered with `//$REVIEW` and `//$TODO` co
 ***
 
 ### Short term work items
-* User interface for editing procedure properties (specifically, their signatures) [@uxmal]
-* Repair metadata loading mechanism [@uxmal]
 * AmigaOS platform designer user interface [@nemerle]
+* Combine low-level and high-level views [@ptomin]
 
 ### Medium term work items
+* Rewrite SSA to use the new algorithm that doesn't require calculating the dominator tree and incorporate aliased register analysis.
 * Fix the `TypedExpressionRewriter` to handle arrays of segmented pointers.
 * Use SSA to discover the ''MODIFIES'' set of trashed registers for each procedure.
 * Finish the implementation of heuristic scanning.
