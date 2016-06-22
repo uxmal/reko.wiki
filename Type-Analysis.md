@@ -34,9 +34,9 @@ E
 This is where Falke's type analysis comes into play. Reko scans through the 
 IR code and assigns to each expression a `TypeVariable` (currently
 `Expression.TypeVariable` but it may get moved elsewhere in the future). Type 
-variables represent the as-yet undetermined data type of anE expression, and 
-the implementation is used to store information gathered from the binary for later stages
-of the analysis. After type variable collection we have:
+variables represent the as-yet undetermined data type of an expression, and 
+the implementation is used to store information gathered from the binary for
+later stages of the analysis. After type variable assignment we have:
 ```
 E        
 .DT
@@ -48,11 +48,11 @@ Once each expression has a `TypeVariable`, reko scans again, this time collectin
 the code. Obviously the initial data type is evidence but, as mentioned above, it
 is normally quite unspecific. However, the operators involved in the expressions
 will allow reko to refine the initial `PrimitiveType` types into more specific 
-types. For example, if reko encounters an expression `i_1 + i_1`, it is highly 
-unlikely that `i_1` is either a floating point value, character, or pointer. 
-Also, any user supplied or platform supplied information is introduced here as 
-well. All this work is carried out by the `ExpressionTypeAscender` and `ExpressionTypeDescender`
-classes.
+types. For example, if reko encounters an expression `i_1 + i_1` (where '+' is integer
+addition), it is highly unlikely that `i_1` is either a floating point value, 
+character, or pointer. Also, any user supplied or platform supplied information 
+is introduced here as well. All this work is carried out by the
+`ExpressionTypeAscender` and `ExpressionTypeDescender` classes.
 
 Each `TypeVariable` has an `OriginalDataType` property, which is the datatype
 that reko can deduce for that type variable, _without_ taking into consideration 
