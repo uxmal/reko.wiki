@@ -7,7 +7,7 @@ To implement a processor architecture, be it a real physical processor or a virt
 
 Naturally, a prerequisite is that you are familiar with the processor, have access to manuals from the manufacturer that describe its architecture, its instruction repertoire, and how its machine code is encoded. In the following discussion, we assume you are implementing support for the (fictitious) processor **MicroFoo**. As you follow these instructions, it will be helpful to consult the souce code of some of the other implemented processor architectures as a guideline.
 
-The first thing to do is to create a new project in the Reko solution, under the `~/src/Arch directory. Your source code should use a namespace like `Reko.Arch.MicroFoo`, and your assembly should be named `Reko.Arch.MicroFoo`.
+The first thing to do is to create a new project in the Reko solution, under the `~/src/Arch` directory. Your source code should use a namespace like `Reko.Arch.MicroFoo`, and your assembly should be named `Reko.Arch.MicroFoo`.
 
 The first class in your project is **`MicroFooArchitecture`**, which must implement the `IProcessorArchitecture` interface. Your implementation must describe how many registers the processor has, how large pointers are, what endianness is used to interpret words stored in memory, and other such machine specific details. Pay special attention to the `GetRegister()` methods, which return a `RegisterStorage` instance representing a specific processor register.
 
