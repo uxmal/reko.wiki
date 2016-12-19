@@ -1,9 +1,8 @@
-Internally Reko uses its own **Register Transfer Language** (RTL) in all analyses it performs. It has no knowledge of processor specific machine instructions. It is the task of each processor architecture implementation to provide a suitable [Rewriter](Rewriter) that translates machine instructions to RTL. 
+Internally Reko uses its own **Register Transfer Language** (RTL) in all analyses it performs. It has no knowledge of processor specific machine instructions. It is the task of each processor architecture implementation to provide a suitable [Rewriter](Rewriter) that translates machine instructions to RTL.
 
 RTL consists of distinct **instructions** and **expressions**.
 
-RTL Instructions
-===
+# RTL Instructions
 
 The instructions are the following:
 
@@ -31,9 +30,8 @@ The instructions are the following:
 **`RtlSideEffect`**: models an instruction that has no observable effect on registers, e.g. the `out` instruction of the x86 architecture:
 `__outb(edx,al)`
 
+# RTL Expressions
 
-RTL Expressions
-===
 All expressions modeled by the Decompiler have a [data type](data type). At the very least, the data type will be one of the neutral `byte` or `word<XX>` types, whose only attribute is their size in bits.
 
 Base expressions constitute the leaf nodes of expression trees. There are three kinds of base expressions:
@@ -47,7 +45,7 @@ Later stages of the decompilation process may produce string constants, which al
 
 **Addresses** are special constants that are known to be pointers to locations. Addresses are especially useful to Reko as it allows it to determine locations referred to by the program. Address must model byzantine addressing schemes such as the infamous x86 segmented addresses, consisting of a segment selector and an offset.
 `004079A0`
-`0C00:1253` 
+`0C00:1253`
 
 **Identifiers** model locations accessed by the program. The name of the identifiers are derived from register names, or synthesized from other values such as stack offsets:
 `r1`
@@ -83,15 +81,14 @@ Expressions can be further composed by combinations of base expressions and the 
 `fn0124_0123(ecx)`
 
 The **DPB** function is derived from a function in Common Lisp that takes its name from a PDP-10 instruction, also called `DPB` (http://pdp10.nocrew.org/docs/instruction-set/Byte.html), which would **d**e**p**osit a **b**yte inside of a larger word. Reko uses `DPB` to models how, on some architectures, a byte load is stored into an architectural register that is wider than a byte without modifying the remainder of the register.  For instance, the m68k instruction:
+
 ```
 move.b (a5),d3
 ```
+
 will be "lifted" to the RTL:
+
 ```
 tmp = Mem0[a5:byte]     // load a byte from memory
 d3 = DPB(d3, tmp, 0)    // deposit the byte at offset 0 of d3.
 ```
-
-
-
-
