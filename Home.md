@@ -10,4 +10,3 @@ Frequently asked questions are answered in the [FAQ](FAQ) pages.
 ### Contributing
 
 If you're interested in contributing to the project, take a look at the [Design](Design) pages to gain insight in how the project is organized. We strongly encourage you to follow the [Test Driven Development](TDD) methodology, with heavy emphasis on [Unit testing](UnitTesting). The [How To](HowTo)  page discusses how you go about implementing new features in the Reko.
-
