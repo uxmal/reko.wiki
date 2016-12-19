@@ -11,6 +11,6 @@ and rewrite it into:
     eax = eax + Mem0[ebx + esi * 4 + 0x0204:word32]
     SZCO = cond(eax)
 
-As you can see, it has translated the machine code instruction into its RTL equivalent. First, the main effect of the instruction is to add a memory value to the current value of the `eax` register. The effective address of the memory instruction has been transformed into an RTL expression. Then the effective address is used inside of a `MemoryAccess` expression, which also has been given a `word32` as the size of the memory access. 
+As you can see, it has translated the machine code instruction into its RTL equivalent. First, the main effect of the instruction is to add a memory value to the current value of the `eax` register. The effective address of the memory instruction has been transformed into an RTL expression. Then the effective address is used inside of a `MemoryAccess` expression, which also has been given a `word32` as the size of the memory access.
 
 However, the x86 `add` instruction also affects the condition codes. Therefore, the rewriter must also emit a statement to model this. The second RTL instruction in the cluster assigns the `S`, `Z`, `C`, and `O` flags (sign, zero, carry, and overflow, respectively) with the result of applying the pseudo-function `cond` to the result of the addition operation. The [condition code elimination] stage of the decompiler will replace processor flag references and `cond` applications with higher-level constructs.
