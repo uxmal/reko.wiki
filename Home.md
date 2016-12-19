@@ -1,6 +1,6 @@
 Reko is a GUI and command-line program that reads executable program binaries, decompiles them, infers data types, and emits structured C source code.
 
-It currently supports loading executable file formats like MZ, ELF, AmigaOS Hunk, and Classic MacOS exectuables. In addition, it has the capability of automatically running unpacking scripts written in the OllyScript language.
+It currently supports loading executable file formats like MZ, ELF, AmigaOS Hunk, and Classic MacOS executables. In addition, it has the capability of automatically running unpacking scripts written in the OllyScript language.
 
 Currently, Reko has reasonably complete support of x86, 68k, PowerPC (32- and 64-bit) processor architectures; you should be able to decompile most of any binary targeting these architectures. Partial support of ARM, MIPS, Z-80, M6502, and PDP-11 processor architectures is in place. Naturally, new architectures are always welcome!
 
