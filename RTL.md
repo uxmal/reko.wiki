@@ -68,10 +68,11 @@ Expressions can be further composed by combinations of base expressions and the 
 `Mem0[fp - 0x12] = r10`
 `ax = Mem1[es:bx + 0x04:word16]`
 
-**Sequences** model expressions that occupy consecutive locations in memory. Commonly used when register pairs are used to represent values that are too wide to fit in one register:
+**Sequences** model expressions that occupy consecutive ordered sequences of registers. Commonly used when register pairs are used to represent values that are too wide to fit in one register:
 `dx:ax`
 `es:bx`
 `hi:lo`
+The sequence construction operator **SEQ** is used to build sequences of other things than registers. For instance, the expression `SEQ(Mem0[ds:bx + 0x0004:word16],Mem0[ds:bx + 0x0002:word16])` models a 32-bit sequence constructed by fetching two 16-bit words from memory in little-endian order. 
 
 **Casts** are used to coerce the data type of an expression to another. This construct is used to type conversion, model sign extension and truncation:
 `(word16) eax`
