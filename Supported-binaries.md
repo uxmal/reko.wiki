@@ -1,49 +1,52 @@
+&#x25FC;&#x25FB;&#x25FB;
+&#x25FC;&#x25FC;&#x25FC;
+
 Reko was designed to be independent of any specific [[processor architecture]], operating system, or executable file format. The tables below show what Reko supports as of version 0.7.1.0:
 
-| Architecture             | Maturity  | Comment
-|--------------------------|-----------|--------
-| ARM                      |           |
-| - 32-bit                 | **        | Uncommon instructions are not implemented yet
-| - Thumb                  | **        | wide <-> thumb transitions not supported yet
-| - 64-bit                 | *         | 
-| AVR                      | *         |
-| M68k                     | ***       |
-| Mips                     | **        |
-| Mos6502                  | **        |
-| Pdp11                    | **        |
-| PowerPC                  | **        |
-| RiscV                    | *         |
-| Sparc                    | *         |
-| SuperH                   | *         |
-| Tlcs 90/900              | *         |
-| VAX                      | *         | Many CISC instructions not implemented
+| Architecture             | Maturity                 | Comment
+|--------------------------|--------------------------|--------
+| ARM                      |                          |
+| - 32-bit                 | &#x25FC;&#x25FC;&#x25FB; | Uncommon instructions are not implemented yet
+| - Thumb                  | &#x25FC;&#x25FC;&#x25FB; | wide <-> thumb transitions not supported yet
+| - 64-bit                 | &#x25FC;&#x25FB;&#x25FB; | 
+| AVR                      | &#x25FC;&#x25FB;&#x25FB; |
+| M68k                     | &#x25FC;&#x25FC;&#x25FC; |
+| Mips                     | &#x25FC;&#x25FC;&#x25FB; |
+| Mos6502                  | &#x25FC;&#x25FC;&#x25FB; |
+| Pdp11                    | &#x25FC;&#x25FC;&#x25FB; |
+| PowerPC                  | &#x25FC;&#x25FC;&#x25FB; |
+| RiscV                    | &#x25FC;&#x25FB;&#x25FB; |
+| Sparc                    | &#x25FC;&#x25FB;&#x25FB; |
+| SuperH                   | &#x25FC;&#x25FB;&#x25FB; |
+| Tlcs 90/900              | &#x25FC;&#x25FB;&#x25FB; |
+| VAX                      | &#x25FC;&#x25FB;&#x25FB; | Many CISC instructions not implemented
 | x86 
-| - 16-bit real mode       | ***       | The first architecture targeted by Reko
-| - 16-bit protected mode  | ***       | 16-bit Windows and OS/2 < 2.0
-| - 32-bit protected mode  | ***       | Support for some advanced extensions may be missing
-| - 64-bit protected mode  | ***       | Support for VEX is not implemented yet
-| Xtensa                   | *         |
-| Z80                      | **        |
+| - 16-bit real mode       | &#x25FC;&#x25FC;&#x25FC; | The first architecture targeted by Reko
+| - 16-bit protected mode  | &#x25FC;&#x25FC;&#x25FC; | 16-bit Windows and OS/2 < 2.0
+| - 32-bit protected mode  | &#x25FC;&#x25FC;&#x25FC; | Support for some advanced extensions may be missing
+| - 64-bit protected mode  | &#x25FC;&#x25FC;&#x25FC; | Support for VEX is not implemented yet
+| Xtensa                   | &#x25FC;&#x25FB;&#x25FB; |
+| Z80                      | &#x25FC;&#x25FC;&#x25FB; |
 
-| File format             | Maturity   | Comment
-|-------------------------|------------|--------
-| MZ executable           |
-| - MS-DOS                | ***        | Some common packers supported
-| - NE                    | ***        |
-| - PE                    | ***        | 
-| ELF exectuable          | ***        |
-| MacOS BinHex            | *          |
-| a.out executable        | *          |
-| COFF executable         | *          |
-| Mach-O                  | *          |
-| AmigaOS Hunk image      | **         |
-| C64 disk image loader   | **         |
-| Sega Genesis ROM        | **	       |
-| Neo Geo Pocket ROM      | **	       |
-| Sega Dreamcast loader   | *	       |
-| Atari TOS .PRG file     | *	       |
-| TRS-80 disk image loader| *	       |
-| VAX/VMS executable      | *	       |
-| RT-11 SAV file          | **	       |
-| RT-11 LDA file          | **	       |
-| LLVM IR file            | **	       |
+| File format             | Maturity                 | Comment
+|-------------------------|--------------------------|--------
+| MZ executable           |                          |
+| - MS-DOS                | &#x25FC;&#x25FC;&#x25FC; | Some common packers supported
+| - NE                    | &#x25FC;&#x25FC;&#x25FC; |
+| - PE                    | &#x25FC;&#x25FC;&#x25FC; | 
+| ELF exectuable          | &#x25FC;&#x25FC;&#x25FC; |
+| MacOS BinHex            | &#x25FC;&#x25FB;&#x25FB; |
+| a.out executable        | &#x25FC;&#x25FB;&#x25FB; |
+| COFF executable         | &#x25FC;&#x25FB;&#x25FB; |
+| Mach-O                  | &#x25FC;&#x25FB;&#x25FB; |
+| AmigaOS Hunk image      | &#x25FC;&#x25FC;&#x25FB; |
+| C64 disk image loader   | &#x25FC;&#x25FC;&#x25FB; |
+| Sega Genesis ROM        | &#x25FC;&#x25FC;&#x25FB; |
+| Neo Geo Pocket ROM      | &#x25FC;&#x25FC;&#x25FB; |
+| Sega Dreamcast loader   | &#x25FC;&#x25FB;&#x25FB; |
+| Atari TOS .PRG file     | &#x25FC;&#x25FB;&#x25FB; |
+| TRS-80 disk image loader| &#x25FC;&#x25FB;&#x25FB; |
+| VAX/VMS executable      | &#x25FC;&#x25FB;&#x25FB; |
+| RT-11 SAV file          | &#x25FC;&#x25FC;&#x25FB; |
+| RT-11 LDA file          | &#x25FC;&#x25FC;&#x25FB; |
+| LLVM IR file            | &#x25FC;&#x25FC;&#x25FB; |
