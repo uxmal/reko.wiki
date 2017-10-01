@@ -1,6 +1,3 @@
-&#x25FC;&#x25FB;&#x25FB;
-&#x25FC;&#x25FC;&#x25FC;
-
 Reko was designed to be independent of any specific [[processor architecture]], operating system, or executable file format. The tables below show what Reko supports as of version 0.7.1.0:
 
 | Architecture             | Maturity                 | Comment
