@@ -2,6 +2,7 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 
 | Architecture             | Maturity                 | Comment
 |--------------------------|--------------------------|--------
+| Alpha AXP                | &#x25FC;&#x25FB;&#x25FB; |
 | ARM                      |                          |
 | - 32-bit                 | &#x25FC;&#x25FC;&#x25FB; | Uncommon instructions are not implemented yet
 | - Thumb                  | &#x25FC;&#x25FC;&#x25FB; | wide <-> thumb transitions not supported yet
