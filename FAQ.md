@@ -1,5 +1,8 @@
 # Frequently Asked Questions
 
+**Does Reko support (processor|operating system|executable file format) `$(FOO)`?**
+The current list of supported processors and file formats is here: [[Supported binaries]]. If you don't find support for `$(FOO)`, open an issue in the Reko issue tracker! It's very helpful if you can provide one or more sample binaries for testing purposes.
+
 **I have a binary that has been packed with a [Packer] and Reko is failing to open it.** Decompiler has an extensible architecture that supports adding unpacking scripts. If you need assistance with a specific unpacking script, create a [Feature request](https://github.com/uxmal/reko/issues) and you will get assistance.
 
 **How do I decompile MS-DOS or COM files, or other executables that don't have an executable file structure?**
