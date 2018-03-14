@@ -8,6 +8,7 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | - Thumb                  | &#x25FC;&#x25FC;&#x25FB; | wide <-> thumb transitions not supported yet
 | - 64-bit                 | &#x25FC;&#x25FB;&#x25FB; | 
 | AVR                      | &#x25FC;&#x25FB;&#x25FB; |
+| Intel 8051               | &#x25FC;&#x25FB;&#x25FB; | 
 | M68k                     | &#x25FC;&#x25FC;&#x25FC; |
 | Mips                     | &#x25FC;&#x25FC;&#x25FB; |
 | Mos6502                  | &#x25FC;&#x25FC;&#x25FB; |
