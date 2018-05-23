@@ -18,6 +18,7 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | Sparc                    | &#x25FC;&#x25FB;&#x25FB; |
 | SuperH                   | &#x25FC;&#x25FB;&#x25FB; |
 | Tlcs 90/900              | &#x25FC;&#x25FB;&#x25FB; |
+| TMS 7000                 | &#x25FC;&#x25FB;&#x25FB; |
 | VAX                      | &#x25FC;&#x25FB;&#x25FB; | Many CISC instructions not implemented
 | x86 
 | - 16-bit real mode       | &#x25FC;&#x25FC;&#x25FC; | The first architecture targeted by Reko
