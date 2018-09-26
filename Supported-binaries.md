@@ -28,6 +28,7 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | - 64-bit protected mode  | &#x25FC;&#x25FC;&#x25FC; | Support for VEX is not implemented yet
 | Xtensa                   | &#x25FC;&#x25FB;&#x25FB; |
 | Z80                      | &#x25FC;&#x25FC;&#x25FB; |
+| zSeries                  | &#x25FC;&#x25FB;&#x25FB; | 64-bit only; ask for support for 32-bit s360,s370
 
 | File format             | Maturity                 | Comment
 |-------------------------|--------------------------|--------
@@ -35,7 +36,7 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | - MS-DOS                | &#x25FC;&#x25FC;&#x25FC; | Some common packers supported
 | - NE                    | &#x25FC;&#x25FC;&#x25FC; |
 | - PE                    | &#x25FC;&#x25FC;&#x25FC; | 
-| ELF exectuable          | &#x25FC;&#x25FC;&#x25FC; |
+| ELF executable          | &#x25FC;&#x25FC;&#x25FC; |
 | MacOS BinHex            | &#x25FC;&#x25FB;&#x25FB; |
 | a.out executable        | &#x25FC;&#x25FB;&#x25FB; |
 | COFF executable         | &#x25FC;&#x25FB;&#x25FB; |
