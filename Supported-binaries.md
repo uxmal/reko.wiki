@@ -1,4 +1,4 @@
-Reko was designed to be independent of any specific [[processor architecture]], operating system, or executable file format. The tables below show what Reko supports as of version 0.7.1.0:
+Reko was designed to be independent of any specific [[processor architecture]], operating system, or executable file format. The tables below show what Reko supports as of version 0.8.0.2:
 
 | Architecture             | Maturity                 | Comment
 |--------------------------|--------------------------|--------
@@ -13,6 +13,7 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | M68k                     | &#x25FC;&#x25FC;&#x25FC; |
 | Mips                     | &#x25FC;&#x25FC;&#x25FB; |
 | Mos6502                  | &#x25FC;&#x25FC;&#x25FB; |
+| MSP430                   | &#x25FC;&#x25FB;&#x25FB; |
 | Pdp11                    | &#x25FC;&#x25FC;&#x25FB; |
 | PowerPC                  | &#x25FC;&#x25FC;&#x25FB; |
 | RiscV                    | &#x25FC;&#x25FB;&#x25FB; |
