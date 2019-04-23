@@ -1,4 +1,4 @@
-Reko was designed to be independent of any specific [[processor architecture]], operating system, or executable file format. The tables below show what Reko supports as of version 0.8.0.2:
+Reko was designed to be independent of any specific [[processor architecture]], operating system, or executable file format. The tables below show what Reko supports as of version 0.8.1.0:
 
 | Architecture             | Maturity                 | Comment
 |--------------------------|--------------------------|--------
@@ -17,6 +17,7 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | Pdp11                    | &#x25FC;&#x25FC;&#x25FB; |
 | PowerPC                  | &#x25FC;&#x25FC;&#x25FB; |
 | RiscV                    | &#x25FC;&#x25FB;&#x25FB; |
+| RL78                     | &#x25FC;&#x25FB;&#x25FB; |
 | Sparc                    | &#x25FC;&#x25FB;&#x25FB; |
 | SuperH                   | &#x25FC;&#x25FB;&#x25FB; |
 | Tlcs 90/900              | &#x25FC;&#x25FB;&#x25FB; |
