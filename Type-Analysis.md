@@ -2,13 +2,9 @@
 
 In order to recover the original type information that may have been present
 in the subject binary file, Reko uses a type inference method based on
-Raimar Falke's 2004 master's thesis "Entwicklung eines Typanalysesystem für
-einen Decompiler" ('Development of a type analysis system for a decompiler'),
+Raimar Falke's 2004 master's thesis "[Entwicklung eines Typanalysesystem für einen Decompiler](https://www.uni-muenster.de/imperia/md/content/fachbereich_physik/technik_didaktik/robotergreifer.pdf)" ('Development of a type analysis system for a decompiler'),
 which is an interprocedural (whole-program) analysis. Reko provides  some
 additions to accommodate real-world code that reko encounters.
-This thesis used to be downloadable from the net from many places, but I
-can't seem to find it anymore. I can provide it for interested parties; be
-aware that it is written in German.
 
 One aspect that I like about Falke's approach is that, unlike other researchers,
 he doesn't approach the type analysis problem as a constraint satisfaction problem,
