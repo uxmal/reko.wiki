@@ -14,6 +14,7 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | Mips                     | &#x25FC;&#x25FC;&#x25FB; |
 | Mos6502                  | &#x25FC;&#x25FC;&#x25FB; |
 | MSP430                   | &#x25FC;&#x25FB;&#x25FB; |
+| PA-RISC                  | &#x25FC;&#x25FB;&#x25FB; |
 | Pdp11                    | &#x25FC;&#x25FC;&#x25FB; |
 | PowerPC                  | &#x25FC;&#x25FC;&#x25FB; |
 | RiscV                    | &#x25FC;&#x25FB;&#x25FB; |
@@ -54,3 +55,4 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | RT-11 SAV file          | &#x25FC;&#x25FC;&#x25FB; |
 | RT-11 LDA file          | &#x25FC;&#x25FC;&#x25FB; |
 | LLVM IR file            | &#x25FC;&#x25FC;&#x25FB; |
+| HP SOM                  | &#x25FC;&#x25FB;&#x25FB; |
