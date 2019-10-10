@@ -12,6 +12,7 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | M6812                    | &#x25FC;&#x25FC;&#x25FB; |
 | M68k                     | &#x25FC;&#x25FC;&#x25FC; |
 | Mips                     | &#x25FC;&#x25FC;&#x25FB; |
+| - NanoMips               | &#x25FC;&#x25FB;&#x25FB; |
 | Mos6502                  | &#x25FC;&#x25FC;&#x25FB; |
 | MSP430                   | &#x25FC;&#x25FB;&#x25FB; |
 | Pdp11                    | &#x25FC;&#x25FC;&#x25FB; |
