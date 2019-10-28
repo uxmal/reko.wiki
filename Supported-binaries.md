@@ -5,9 +5,10 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | Alpha AXP                | &#x25FC;&#x25FB;&#x25FB; |
 | ARM                      |                          | For all ARM instruction sets, the base instruction coverage is good, while SIMD instructions need more love
 | - A32                    | &#x25FC;&#x25FC;&#x25FB; | 
-| - T32                    | &#x25FC;&#x25FC;&#x25FB; | wide <-> thumb transitions not supported yet
+| - T32                    | &#x25FC;&#x25FC;&#x25FB; | 
 | - AArch64                | &#x25FC;&#x25FC;&#x25FB; | 
 | AVR                      | &#x25FC;&#x25FB;&#x25FB; |
+| Cray Y-MP                | &#x25FB;&#x25FB;&#x25FB; | 
 | Intel 8051               | &#x25FC;&#x25FB;&#x25FB; | 
 | M6812                    | &#x25FC;&#x25FC;&#x25FB; |
 | M68k                     | &#x25FC;&#x25FC;&#x25FC; |
@@ -29,7 +30,7 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | - 16-bit real mode       | &#x25FC;&#x25FC;&#x25FC; | The first architecture targeted by Reko
 | - 16-bit protected mode  | &#x25FC;&#x25FC;&#x25FC; | 16-bit Windows and OS/2 < 2.0
 | - 32-bit protected mode  | &#x25FC;&#x25FC;&#x25FC; | Support for some advanced extensions may be missing
-| - 64-bit protected mode  | &#x25FC;&#x25FC;&#x25FC; | Support for VEX is not implemented yet
+| - 64-bit protected mode  | &#x25FC;&#x25FC;&#x25FC; | 
 | Xtensa                   | &#x25FC;&#x25FB;&#x25FB; |
 | Z80                      | &#x25FC;&#x25FC;&#x25FB; |
 | zSeries                  | &#x25FC;&#x25FB;&#x25FB; | 64-bit only; ask for support for 32-bit s360,s370
