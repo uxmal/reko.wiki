@@ -16,6 +16,7 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | - NanoMips               | &#x25FC;&#x25FB;&#x25FB; |
 | Mos6502                  | &#x25FC;&#x25FC;&#x25FB; |
 | MSP430                   | &#x25FC;&#x25FB;&#x25FB; |
+| OpenRISC                 | &#x25FC;&#x25FC;&#x25FB; |
 | PA-RISC                  | &#x25FC;&#x25FB;&#x25FB; |
 | Pdp11                    | &#x25FC;&#x25FC;&#x25FB; |
 | PowerPC                  | &#x25FC;&#x25FC;&#x25FB; |
