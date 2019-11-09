@@ -59,3 +59,5 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | RT-11 LDA file          | &#x25FC;&#x25FC;&#x25FB; |
 | LLVM IR file            | &#x25FC;&#x25FC;&#x25FB; |
 | HP SOM                  | &#x25FC;&#x25FB;&#x25FB; |
+| Nintendo Gamecube/Wii DOL | &#x25FC;&#x25FC;&#x25FB; |
+| Xbox 360 XEX | &#x25FC;&#x25FB;&#x25FB; |
