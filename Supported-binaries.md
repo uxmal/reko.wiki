@@ -1,4 +1,4 @@
-Reko was designed to be independent of any specific [[processor architecture]], operating system, or executable file format. The tables below show what Reko supports as of version 0.8.1.0:
+Reko was designed to be independent of any specific [[processor architecture]], operating system, or executable file format. The tables below show what Reko supports as of version 0.9.1.0:
 
 | Architecture             | Maturity                 | Comment
 |--------------------------|--------------------------|--------
@@ -8,17 +8,24 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | - T32                    | &#x25FC;&#x25FC;&#x25FB; | 
 | - AArch64                | &#x25FC;&#x25FC;&#x25FB; | 
 | AVR                      | &#x25FC;&#x25FB;&#x25FB; |
+| BlackFin                 | &#x25FB;&#x25FB;&#x25FB; | 
 | Cray Y-MP                | &#x25FB;&#x25FB;&#x25FB; | 
 | Intel 8051               | &#x25FC;&#x25FB;&#x25FB; | 
+| LatticeMico              | &#x25FC;&#x25FB;&#x25FB; |
+| M6809                    | &#x25FC;&#x25FB;&#x25FB; |
 | M6812                    | &#x25FC;&#x25FC;&#x25FB; |
 | M68k                     | &#x25FC;&#x25FC;&#x25FC; |
+| MicroBlaze               | &#x25FC;&#x25FB;&#x25FB; |
 | Mips                     | &#x25FC;&#x25FC;&#x25FB; |
 | - NanoMips               | &#x25FC;&#x25FB;&#x25FB; |
 | Mos6502                  | &#x25FC;&#x25FC;&#x25FB; |
+| WDC65816                 | &#x25FB;&#x25FB;&#x25FB; |
 | MSP430                   | &#x25FC;&#x25FB;&#x25FB; |
 | OpenRISC                 | &#x25FC;&#x25FC;&#x25FB; |
 | PA-RISC                  | &#x25FC;&#x25FB;&#x25FB; |
 | Pdp11                    | &#x25FC;&#x25FC;&#x25FB; |
+| PIC-16                   | &#x25FC;&#x25FC;&#x25FB; |
+| PIC-18                   | &#x25FC;&#x25FC;&#x25FB; |
 | PowerPC                  | &#x25FC;&#x25FC;&#x25FB; |
 | RiscV                    | &#x25FC;&#x25FB;&#x25FB; |
 | RL78                     | &#x25FC;&#x25FB;&#x25FB; |
@@ -27,7 +34,8 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | Tlcs 90/900              | &#x25FC;&#x25FB;&#x25FB; |
 | TMS 7000                 | &#x25FC;&#x25FB;&#x25FB; |
 | VAX                      | &#x25FC;&#x25FB;&#x25FB; | Many CISC instructions not implemented
-| x86 
+| WE32100                  | &#x25FC;&#x25FB;&#x25FB; |
+| x86                      |                          |
 | - 16-bit real mode       | &#x25FC;&#x25FC;&#x25FC; | The first architecture targeted by Reko
 | - 16-bit protected mode  | &#x25FC;&#x25FC;&#x25FC; | 16-bit Windows and OS/2 < 2.0
 | - 32-bit protected mode  | &#x25FC;&#x25FC;&#x25FC; | Support for some advanced extensions may be missing
@@ -53,6 +61,7 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | Neo Geo Pocket ROM      | &#x25FC;&#x25FC;&#x25FB; |
 | Sega Dreamcast loader   | &#x25FC;&#x25FB;&#x25FB; |
 | Atari TOS .PRG file     | &#x25FC;&#x25FB;&#x25FB; |
+| SNES ROM loader         | &#x25FC;&#x25FB;&#x25FB; | Help wanted!
 | TRS-80 disk image loader| &#x25FC;&#x25FB;&#x25FB; |
 | VAX/VMS executable      | &#x25FC;&#x25FB;&#x25FB; |
 | RT-11 SAV file          | &#x25FC;&#x25FC;&#x25FB; |
