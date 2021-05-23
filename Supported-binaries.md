@@ -1,4 +1,4 @@
-Reko was designed to be independent of any specific [[processor architecture]], operating system, or executable file format. The tables below show what Reko supports as of version 0.9.2.0:
+Reko was designed to be independent of any specific [[processor architecture]], operating system, or executable file format. The tables below show what Reko supports as of version 0.9.3.0:
 
 | Architecture             | Maturity                 | Comment
 |--------------------------|--------------------------|--------
@@ -11,6 +11,7 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | AVR                      | &#x25FC;&#x25FB;&#x25FB; |
 | AVR32                    | &#x25FC;&#x25FB;&#x25FB; |
 | BlackFin                 | &#x25FB;&#x25FB;&#x25FB; | 
+| C166                     | &#x25FC;&#x25FB;&#x25FB; | 
 | CompacRISC CR16          | &#x25FB;&#x25FB;&#x25FB; | 
 | Cray Y-MP                | &#x25FB;&#x25FB;&#x25FB; | 
 | H8                       | &#x25FC;&#x25FB;&#x25FB; | 
@@ -23,6 +24,7 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | M68k                     | &#x25FC;&#x25FC;&#x25FC; |
 | MCore                    | &#x25FC;&#x25FB;&#x25FB; |
 | MicroBlaze               | &#x25FC;&#x25FB;&#x25FB; |
+| MIL-STD-1750A            | &#x25FC;&#x25FB;&#x25FB; |
 | Mips                     | &#x25FC;&#x25FC;&#x25FB; |
 | - NanoMips               | &#x25FC;&#x25FB;&#x25FB; |
 | Mos6502                  | &#x25FC;&#x25FC;&#x25FB; |
@@ -52,6 +54,12 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | Xtensa                   | &#x25FC;&#x25FB;&#x25FB; |
 | Z80                      | &#x25FC;&#x25FC;&#x25FB; |
 | zSeries                  | &#x25FC;&#x25FB;&#x25FB; | 64-bit only; ask for support for 32-bit s360,s370
+
+Legend:
+&#x25FB;&#x25FB;&#x25FB; - Minimal support; a small subset of the instructions are disassembled
+&#x25FC;&#x25FB;&#x25FB; - Disassembler handles common instructions; rewriter partially complete
+&#x25FC;&#x25FC;&#x25FB; - Capable of handling reasonably large binaries, and most instructions
+&#x25FC;&#x25FC;&#x25FC; - Thoroughly tested and stable
 
 | File format             | Maturity                 | Comment
 |-------------------------|--------------------------|--------
@@ -83,7 +91,13 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | Sega Dreamcast ROM      | &#x25FC;&#x25FB;&#x25FB; |
 | SNES ROM                | &#x25FC;&#x25FB;&#x25FB; | Help wanted!
 | SNES SMC                | &#x25FC;&#x25FB;&#x25FB; | Help wanted!
+| Tektronix HEX           | &#x25FC;&#x25FB;&#x25FB; |
 | TRS-80 disk image       | &#x25FC;&#x25FB;&#x25FB; |
 | VAX/VMS executable      | &#x25FC;&#x25FB;&#x25FB; |
 | Xbox XBE                | &#x25FC;&#x25FB;&#x25FB; |
 | Xbox 360 XEX1, XEX2     | &#x25FC;&#x25FB;&#x25FB; |
+
+&#x25FB;&#x25FB;&#x25FB; - Minimal support; can recognize and load small/simple files
+&#x25FC;&#x25FB;&#x25FB; - Loader is able to load most files successfully
+&#x25FC;&#x25FC;&#x25FB; - Capable of handling large binaries
+&#x25FC;&#x25FC;&#x25FC; - Thoroughly tested and stable
