@@ -1,4 +1,4 @@
-Reko was designed to be independent of any specific [[processor architecture]], operating system, or executable file format. The tables below show what Reko supports as of version 0.9.3.0:
+Reko was designed to be independent of any specific [[processor architecture]], operating system, or executable file format. The tables below show what Reko supports as of version 0.10.2.0:
 
 | Architecture             | Maturity                 | Comment
 |--------------------------|--------------------------|--------
@@ -14,11 +14,13 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | C166                     | &#x25FC;&#x25FB;&#x25FB; | 
 | CompacRISC CR16          | &#x25FB;&#x25FB;&#x25FB; | 
 | Cray Y-MP                | &#x25FB;&#x25FB;&#x25FB; | 
+| Etrax                    | &#x25FC;&#x25FB;&#x25FB; | 
 | H8                       | &#x25FC;&#x25FB;&#x25FB; | 
 | Hexagon                  | &#x25FC;&#x25FB;&#x25FB; | 
 | Intel 8051               | &#x25FC;&#x25FB;&#x25FB; | 
 | Intel IA64               | &#x25FB;&#x25FB;&#x25FB; | 
 | LatticeMico              | &#x25FC;&#x25FB;&#x25FB; |
+| Nios-II                  | &#x25FC;&#x25FC;&#x25FB; |
 | M6809                    | &#x25FC;&#x25FB;&#x25FB; |
 | M6812                    | &#x25FC;&#x25FC;&#x25FB; |
 | M68k                     | &#x25FC;&#x25FC;&#x25FC; |
@@ -38,6 +40,7 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | PowerPC                  | &#x25FC;&#x25FC;&#x25FB; |
 | RiscV                    | &#x25FC;&#x25FB;&#x25FB; |
 | RL78                     | &#x25FC;&#x25FB;&#x25FB; |
+| Sanyo LC8670             | &#x25FC;&#x25FB;&#x25FB; |
 | Sparc                    | &#x25FC;&#x25FB;&#x25FB; |
 | SuperH                   | &#x25FC;&#x25FB;&#x25FB; |
 | Tlcs 90/900              | &#x25FC;&#x25FB;&#x25FB; |
