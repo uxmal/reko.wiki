@@ -4,7 +4,7 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 |--------------------------|--------------------------|--------
 | Alpha AXP                | &#x25FC;&#x25FB;&#x25FB; |
 | ARCompact                | &#x25FC;&#x25FB;&#x25FB; |
-| ARM                      |                          | For all ARM instruction sets, the base instruction coverage is good, while SIMD instructions need more love
+| ARM                      |                          | 
 | - A32                    | &#x25FC;&#x25FC;&#x25FC; | 
 | - T32                    | &#x25FC;&#x25FC;&#x25FC; | 
 | - AArch64                | &#x25FC;&#x25FC;&#x25FB; | 
@@ -20,7 +20,6 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | Intel 8051               | &#x25FC;&#x25FB;&#x25FB; | 
 | Intel IA64               | &#x25FB;&#x25FB;&#x25FB; | 
 | LatticeMico              | &#x25FC;&#x25FB;&#x25FB; |
-| Nios-II                  | &#x25FC;&#x25FC;&#x25FB; |
 | M6809                    | &#x25FC;&#x25FB;&#x25FB; |
 | M6812                    | &#x25FC;&#x25FC;&#x25FB; |
 | M68k                     | &#x25FC;&#x25FC;&#x25FC; |
@@ -32,8 +31,10 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | Mos6502                  | &#x25FC;&#x25FC;&#x25FB; |
 | WDC65816                 | &#x25FB;&#x25FB;&#x25FB; |
 | MSP430                   | &#x25FC;&#x25FB;&#x25FB; |
+| Nios-II                  | &#x25FC;&#x25FC;&#x25FB; |
 | OpenRISC                 | &#x25FC;&#x25FC;&#x25FB; |
 | PA-RISC                  | &#x25FC;&#x25FB;&#x25FB; |
+| PDP-10                   | &#x25FC;&#x25FB;&#x25FB; |
 | PDP-11                   | &#x25FC;&#x25FC;&#x25FB; |
 | PIC-16                   | &#x25FC;&#x25FC;&#x25FB; |
 | PIC-18                   | &#x25FC;&#x25FC;&#x25FB; |
@@ -95,6 +96,7 @@ Legend:
 | SNES ROM                | &#x25FC;&#x25FB;&#x25FB; | Help wanted!
 | SNES SMC                | &#x25FC;&#x25FB;&#x25FB; | Help wanted!
 | Tektronix HEX           | &#x25FC;&#x25FB;&#x25FB; |
+| Terse executable        | &#x25FC;&#x25FB;&#x25FB; |
 | TRS-80 disk image       | &#x25FC;&#x25FB;&#x25FB; |
 | VAX/VMS executable      | &#x25FC;&#x25FB;&#x25FB; |
 | Xbox XBE                | &#x25FC;&#x25FB;&#x25FB; |
