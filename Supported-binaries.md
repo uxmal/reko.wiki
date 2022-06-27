@@ -20,6 +20,7 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | Intel 8051               | &#x25FC;&#x25FB;&#x25FB; | 
 | Intel IA64               | &#x25FB;&#x25FB;&#x25FB; | 
 | LatticeMico              | &#x25FC;&#x25FB;&#x25FB; |
+| Loongson LoongArch       | &#x25FC;&#x25FB;&#x25FB; |
 | M6809                    | &#x25FC;&#x25FB;&#x25FB; |
 | M6812                    | &#x25FC;&#x25FC;&#x25FB; |
 | M68k                     | &#x25FC;&#x25FC;&#x25FC; |
