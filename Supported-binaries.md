@@ -2,6 +2,7 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 
 | Architecture             | Maturity                 | Comment
 |--------------------------|--------------------------|--------
+| AEON                     | &#x25FC;&#x25FB;&#x25FB; | Reverse engineered
 | Alpha AXP                | &#x25FC;&#x25FB;&#x25FB; |
 | ARCompact                | &#x25FC;&#x25FB;&#x25FB; |
 | ARM                      |                          | 
@@ -14,9 +15,12 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | C166                     | &#x25FC;&#x25FB;&#x25FB; | 
 | CompacRISC CR16          | &#x25FB;&#x25FB;&#x25FB; | 
 | Cray Y-MP                | &#x25FB;&#x25FB;&#x25FB; | 
-| Etrax                    | &#x25FC;&#x25FB;&#x25FB; | 
-| H8                       | &#x25FC;&#x25FB;&#x25FB; | 
+| Etrax                    | &#x25FC;&#x25FB;&#x25FB; |
+| Fujitsu F2MC16FX         | &#x25FB;&#x25FB;&#x25FB; |
+| Gameboy LR35902          | &#x25FC;&#x25FC;&#x25FB; | 
 | Hexagon                  | &#x25FC;&#x25FB;&#x25FB; | 
+| Hitachi H8               | &#x25FC;&#x25FB;&#x25FB; | 
+| Infineon TriCore         | &#x25FB;&#x25FB;&#x25FB; | 
 | Intel 8051               | &#x25FC;&#x25FB;&#x25FB; | 
 | Intel IA64               | &#x25FB;&#x25FB;&#x25FB; | 
 | LatticeMico              | &#x25FC;&#x25FB;&#x25FB; |
@@ -28,6 +32,7 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | MicroBlaze               | &#x25FC;&#x25FB;&#x25FB; |
 | MIL-STD-1750A            | &#x25FC;&#x25FB;&#x25FB; |
 | Mips                     | &#x25FC;&#x25FC;&#x25FB; |
+| - MicroMips              | &#x25FC;&#x25FB;&#x25FB; |
 | - NanoMips               | &#x25FC;&#x25FB;&#x25FB; |
 | Mos6502                  | &#x25FC;&#x25FC;&#x25FB; |
 | WDC65816                 | &#x25FB;&#x25FB;&#x25FB; |
@@ -35,12 +40,14 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | Nios-II                  | &#x25FC;&#x25FC;&#x25FB; |
 | OpenRISC                 | &#x25FC;&#x25FC;&#x25FB; |
 | PA-RISC                  | &#x25FC;&#x25FB;&#x25FB; |
+| Padauk                   | &#x25FC;&#x25FB;&#x25FB; |
+| PDP-7                    | &#x25FB;&#x25FB;&#x25FB; |
 | PDP-10                   | &#x25FC;&#x25FB;&#x25FB; |
 | PDP-11                   | &#x25FC;&#x25FC;&#x25FB; |
 | PIC-16                   | &#x25FC;&#x25FC;&#x25FB; |
 | PIC-18                   | &#x25FC;&#x25FC;&#x25FB; |
 | PowerPC                  | &#x25FC;&#x25FC;&#x25FB; |
-| RiscV                    | &#x25FC;&#x25FB;&#x25FB; |
+| Risc-V                   | &#x25FC;&#x25FB;&#x25FB; |
 | RL78                     | &#x25FC;&#x25FB;&#x25FB; |
 | Sanyo LC8670             | &#x25FC;&#x25FB;&#x25FB; |
 | Sparc                    | &#x25FC;&#x25FB;&#x25FB; |
