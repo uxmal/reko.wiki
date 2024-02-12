@@ -15,13 +15,13 @@ If you are using the GUI client, go to main menu and select **File** > **Open As
 If you are using the command-line client, use the following incantation:
 
 ```cmd
-decompile --arch <processor> --env <O/S> --base <address> --entry <address> <filename>
+reko decompile --arch <processor> --env <O/S> --base <address> --entry <address> <filename>
 ```
 
 Examples: if your executable is an MS-DOS COM file, use
 
 ```cmd
-decompile --arch x86-real-16 --env ms-dos --base 0C00:0100 foo.com
+reko decompile --arch x86-real-16 --env ms-dos --base 0C00:0100 foo.com
 ```
 
 Notice that if you leave out the `--entry` switch, Reko will use the `--base` address as a starting point.
@@ -29,5 +29,5 @@ Notice that if you leave out the `--entry` switch, Reko will use the `--base` ad
 If your executable is a CP/M COM file, you would use
 
 ```cmd
-decompile --arch z80 --env cpm --base 0100 foo.com
+reko decompile --arch z80 --env cpm --base 0100 foo.com
 ```

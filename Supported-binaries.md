@@ -15,6 +15,7 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | C166                     | &#x25FC;&#x25FB;&#x25FB; | 
 | CompacRISC CR16          | &#x25FB;&#x25FB;&#x25FB; | 
 | Cray Y-MP                | &#x25FB;&#x25FB;&#x25FB; | 
+| C-Sky                    | &#x25FC;&#x25FC;&#x25FB; | Floating point instructions not implemented yet 
 | Etrax                    | &#x25FC;&#x25FB;&#x25FB; |
 | Fujitsu F2MC16FX         | &#x25FB;&#x25FB;&#x25FB; |
 | Gameboy LR35902          | &#x25FC;&#x25FC;&#x25FB; | 
