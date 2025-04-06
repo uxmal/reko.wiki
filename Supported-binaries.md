@@ -11,6 +11,7 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | - AArch64                | &#x25FC;&#x25FC;&#x25FB; | 
 | AVR                      | &#x25FC;&#x25FB;&#x25FB; |
 | AVR32                    | &#x25FC;&#x25FB;&#x25FB; |
+| Beyond BE                | &#x25FC;&#x25FB;&#x25FB; |
 | BlackFin                 | &#x25FB;&#x25FB;&#x25FB; | 
 | C166                     | &#x25FC;&#x25FB;&#x25FB; | 
 | CompacRISC CR16          | &#x25FB;&#x25FB;&#x25FB; | 
@@ -24,12 +25,14 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | Infineon TriCore         | &#x25FB;&#x25FB;&#x25FB; | 
 | Intel 8051               | &#x25FC;&#x25FB;&#x25FB; | 
 | Intel IA64               | &#x25FB;&#x25FB;&#x25FB; | 
+| Angstrem KR1878          | &#x25FC;&#x25FB;&#x25FB; | 
 | LatticeMico              | &#x25FC;&#x25FB;&#x25FB; |
 | Loongson LoongArch       | &#x25FC;&#x25FB;&#x25FB; |
 | M6809                    | &#x25FC;&#x25FB;&#x25FB; |
 | M6812                    | &#x25FC;&#x25FC;&#x25FB; |
 | M68k                     | &#x25FC;&#x25FC;&#x25FC; |
 | MCore                    | &#x25FC;&#x25FB;&#x25FB; |
+| Maxim MaxQ               | &#x25FC;&#x25FB;&#x25FB; |
 | MicroBlaze               | &#x25FC;&#x25FB;&#x25FB; |
 | MIL-STD-1750A            | &#x25FC;&#x25FB;&#x25FB; |
 | Mips                     | &#x25FC;&#x25FC;&#x25FB; |
@@ -37,11 +40,13 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | - NanoMips               | &#x25FC;&#x25FB;&#x25FB; |
 | Mos6502                  | &#x25FC;&#x25FC;&#x25FB; |
 | WDC65816                 | &#x25FB;&#x25FB;&#x25FB; |
+| MN103                    | &#x25FC;&#x25FB;&#x25FB; |
 | MSP430                   | &#x25FC;&#x25FB;&#x25FB; |
 | Nios-II                  | &#x25FC;&#x25FC;&#x25FB; |
 | OpenRISC                 | &#x25FC;&#x25FC;&#x25FB; |
 | PA-RISC                  | &#x25FC;&#x25FB;&#x25FB; |
 | Padauk                   | &#x25FC;&#x25FB;&#x25FB; |
+| PDP-1                    | &#x25FC;&#x25FB;&#x25FB; |
 | PDP-7                    | &#x25FB;&#x25FB;&#x25FB; |
 | PDP-10                   | &#x25FC;&#x25FB;&#x25FB; |
 | PDP-11                   | &#x25FC;&#x25FC;&#x25FB; |
@@ -53,8 +58,11 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | Sanyo LC8670             | &#x25FC;&#x25FB;&#x25FB; |
 | Sparc                    | &#x25FC;&#x25FB;&#x25FB; |
 | SuperH                   | &#x25FC;&#x25FB;&#x25FB; |
+| SX-Aurora                | &#x25FC;&#x25FB;&#x25FB; |
+| Telink TC32              | &#x25FC;&#x25FB;&#x25FB; |
 | Tlcs 90/900              | &#x25FC;&#x25FB;&#x25FB; |
 | TMS 7000                 | &#x25FC;&#x25FB;&#x25FB; |
+| Tricore                  | &#x25FC;&#x25FB;&#x25FB; |
 | V850                     | &#x25FC;&#x25FB;&#x25FB; |
 | VAX                      | &#x25FC;&#x25FB;&#x25FB; | Many CISC instructions not implemented
 | WE32100                  | &#x25FC;&#x25FB;&#x25FB; |
