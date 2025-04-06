@@ -1,9 +1,10 @@
-Reko was designed to be independent of any specific [[processor architecture]], operating system, or executable file format. The tables below show what Reko supports as of version 0.10.2.0:
+Reko was designed to be independent of any specific [[processor architecture]], operating system, or executable file format. The tables below show what Reko supports as of version 0.12.0.0:
 
 | Architecture             | Maturity                 | Comment
 |--------------------------|--------------------------|--------
 | AEON                     | &#x25FC;&#x25FB;&#x25FB; | Reverse engineered
 | Alpha AXP                | &#x25FC;&#x25FB;&#x25FB; |
+| Angstrem KR1878          | &#x25FC;&#x25FB;&#x25FB; |
 | ARCompact                | &#x25FC;&#x25FB;&#x25FB; |
 | ARM                      |                          | 
 | - A32                    | &#x25FC;&#x25FC;&#x25FC; | 
@@ -25,7 +26,6 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | Infineon TriCore         | &#x25FB;&#x25FB;&#x25FB; | 
 | Intel 8051               | &#x25FC;&#x25FB;&#x25FB; | 
 | Intel IA64               | &#x25FB;&#x25FB;&#x25FB; | 
-| Angstrem KR1878          | &#x25FC;&#x25FB;&#x25FB; | 
 | LatticeMico              | &#x25FC;&#x25FB;&#x25FB; |
 | Loongson LoongArch       | &#x25FC;&#x25FB;&#x25FB; |
 | M6809                    | &#x25FC;&#x25FB;&#x25FB; |
@@ -35,12 +35,12 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | Maxim MaxQ               | &#x25FC;&#x25FB;&#x25FB; |
 | MicroBlaze               | &#x25FC;&#x25FB;&#x25FB; |
 | MIL-STD-1750A            | &#x25FC;&#x25FB;&#x25FB; |
+| Matsushita MN103         | &#x25FC;&#x25FB;&#x25FB; |
 | Mips                     | &#x25FC;&#x25FC;&#x25FB; |
 | - MicroMips              | &#x25FC;&#x25FB;&#x25FB; |
 | - NanoMips               | &#x25FC;&#x25FB;&#x25FB; |
 | Mos6502                  | &#x25FC;&#x25FC;&#x25FB; |
 | WDC65816                 | &#x25FB;&#x25FB;&#x25FB; |
-| MN103                    | &#x25FC;&#x25FB;&#x25FB; |
 | MSP430                   | &#x25FC;&#x25FB;&#x25FB; |
 | Nios-II                  | &#x25FC;&#x25FC;&#x25FB; |
 | OpenRISC                 | &#x25FC;&#x25FC;&#x25FB; |
