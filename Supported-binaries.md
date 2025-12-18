@@ -15,6 +15,7 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | Beyond BE                | &#x25FC;&#x25FB;&#x25FB; |
 | BlackFin                 | &#x25FB;&#x25FB;&#x25FB; | 
 | C166                     | &#x25FC;&#x25FB;&#x25FB; | 
+| Seiko Epson C33          | &#x25FC;&#x25FB;&#x25FB; | 
 | CompacRISC CR16          | &#x25FB;&#x25FB;&#x25FB; | 
 | Cray Y-MP                | &#x25FB;&#x25FB;&#x25FB; | 
 | C-Sky                    | &#x25FC;&#x25FC;&#x25FB; | Floating point instructions not implemented yet 
@@ -26,11 +27,16 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | Infineon TriCore         | &#x25FB;&#x25FB;&#x25FB; | 
 | Intel 8051               | &#x25FC;&#x25FB;&#x25FB; | 
 | Intel IA64               | &#x25FB;&#x25FB;&#x25FB; | 
+| Kalimba                  | &#x25FC;&#x25FB;&#x25FB; |
 | LatticeMico              | &#x25FC;&#x25FB;&#x25FB; |
+| LC8670                   | &#x25FC;&#x25FB;&#x25FB; |
 | Loongson LoongArch       | &#x25FC;&#x25FB;&#x25FB; |
+| M16C                     | &#x25FC;&#x25FB;&#x25FB; |
 | M6809                    | &#x25FC;&#x25FB;&#x25FB; |
 | M6812                    | &#x25FC;&#x25FC;&#x25FB; |
 | M68k                     | &#x25FC;&#x25FC;&#x25FC; |
+| M88k                     | &#x25FC;&#x25FB;&#x25FB; |
+| M8C                      | &#x25FC;&#x25FB;&#x25FB; |
 | MCore                    | &#x25FC;&#x25FB;&#x25FB; |
 | Maxim MaxQ               | &#x25FC;&#x25FB;&#x25FB; |
 | MicroBlaze               | &#x25FC;&#x25FB;&#x25FB; |
@@ -39,10 +45,14 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | Mips                     | &#x25FC;&#x25FC;&#x25FB; |
 | - MicroMips              | &#x25FC;&#x25FB;&#x25FB; |
 | - NanoMips               | &#x25FC;&#x25FB;&#x25FB; |
+| MN103                    | &#x25FC;&#x25FB;&#x25FB; |
 | Mos6502                  | &#x25FC;&#x25FC;&#x25FB; |
 | WDC65816                 | &#x25FB;&#x25FB;&#x25FB; |
 | MSP430                   | &#x25FC;&#x25FB;&#x25FB; |
 | Nios-II                  | &#x25FC;&#x25FC;&#x25FB; |
+| NS32k                    | &#x25FC;&#x25FB;&#x25FB; |
+| NX8-200                  | &#x25FC;&#x25FB;&#x25FB; |
+| NX8-500                  | &#x25FC;&#x25FB;&#x25FB; |
 | OpenRISC                 | &#x25FC;&#x25FC;&#x25FB; |
 | PA-RISC                  | &#x25FC;&#x25FB;&#x25FB; |
 | Padauk                   | &#x25FC;&#x25FB;&#x25FB; |
@@ -55,6 +65,7 @@ Reko was designed to be independent of any specific [[processor architecture]], 
 | PowerPC                  | &#x25FC;&#x25FC;&#x25FB; |
 | Risc-V                   | &#x25FC;&#x25FB;&#x25FB; |
 | RL78                     | &#x25FC;&#x25FB;&#x25FB; |
+| Renesas RXV2             | &#x25FC;&#x25FB;&#x25FB; |
 | Sanyo LC8670             | &#x25FC;&#x25FB;&#x25FB; |
 | Sparc                    | &#x25FC;&#x25FB;&#x25FB; |
 | SuperH                   | &#x25FC;&#x25FB;&#x25FB; |
